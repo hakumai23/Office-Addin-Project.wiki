@@ -1,4 +1,4 @@
-# Office-Addins-Project wikiへようこそ！
+# Office-Addin-Project wikiへようこそ！
 ## 目次
 * [概要](#概要)
 * [開発方法](#開発方法)
