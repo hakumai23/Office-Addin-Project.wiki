@@ -14,7 +14,21 @@ codespacesの使い方については[セットアップ](#セットアップ)�
 * [codespacesで開発](#codespacesで開発)
 * ローカルで開発
 ### codespacesで開発
-後で書きます。
+1. まずリポジトリのメイン画面に戻る。
+2. 緑色のCodeボタンからCodespacesタブに変えてdevelopを押す。
+3. 完了。
+
+***
+
+**実行方法**
+1. kanbun-addinディレクトリに移動する。  
+`cd kanbun-addin`
+2. ビルドする  
+`npm run build`
+3. zip化する  
+`zip -r dist.zip dist/`
+4. デプロイする  
+あとで書きます。
 ## ブランチについて
 ブランチの管理方法についてはまだ未定です。
 ただコミットするときmainはやめて欲しいです。  
