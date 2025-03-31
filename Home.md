@@ -39,7 +39,7 @@ zipファイルを右クリックしてダウンロード
 ***
 
 ### ローカルで開発
-1. githubデスクトップやgitなどの任意の方法でクローンする
+1. githubデスクトップやgitなどの任意の方法で[クローン](https://github.com/hakumai22/Office-Addin-Project/wiki/クローン方法)する
 2. vscodeでクローンしたディレクトリを開く。
 3. 完了。
 ### 実行方法
